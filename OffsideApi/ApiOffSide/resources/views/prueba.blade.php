@@ -431,13 +431,7 @@
             <p style="text-align: center; margin-bottom: 40px; font-size: 1.1em; color: var(--text-medium);">Somos los dos cerebros y las manos detrás de OFFSIDE.</p>
             <div class="team-grid">
                 <div class="team-member">
-                    <!-- 
-                        Imagen de perfil de Javier Saugar Maqueda.
-                        Por favor, asegúrate de que esta URL sea CORRECTA Y ACCESIBLE públicamente desde tu servidor.
-                        Si la URL no funciona, verifica que la imagen esté subida correctamente
-                        en "https://apioffside.com/storage/imagenes/jsm_Fot.jpg"
-                        y que los permisos del servidor sean correctos, así como el enlace simbólico de Laravel.
-                    -->
+                 
                     <img src="{{asset('imagenes/jsmFoto.jpg')}}" alt="Foto de Javier Saugar Maqueda" onerror="this.onerror=null; this.src='https://placehold.co/180x180/4CAF50/FFFFFF?text=J.S.M.';" />
                     <h3>Javier Saugar Maqueda</h3>
                     <p><strong>Cofundador & Desarrollador Backend</strong></p>

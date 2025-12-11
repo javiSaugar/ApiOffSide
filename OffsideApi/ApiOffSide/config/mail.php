@@ -13,6 +13,9 @@ return [
     | "mailers" array. Examples of each type of mailer are provided.
     |
     */
+    'resend' => [
+    'transport' => 'resend',
+],
 
     'default' => env('MAIL_MAILER', 'log'),
 
